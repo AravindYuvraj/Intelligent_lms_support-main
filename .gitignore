@@ -1,0 +1,7 @@
+.env
+.venv
+.vscode
+__pycache__
+node_modules
+.next
+lms_support.log
